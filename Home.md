@@ -8,6 +8,6 @@ You can also find the pages in the sidebar on the right side of the screen.
 * [Objektorienteret programmering (2 uger) refences types](https://github.com/rasmuswork/h1/wiki/Objektorienteret-programmering)
 * [Databaseprogrammering (1 uger)](https://github.com/rasmuswork/h1/wiki/Database)
 * [Computerteknologi (1 uger)](https://github.com/rasmuswork/h1/wiki/Computerteknologi)
-* ClientSite-programmering (1 uger)
+* [ClientSite-programmering (1 uger)](https://github.com/rasmuswork/h1/wiki/Client-side)
 * Objekt orienteret analyse og Design (1 uger)
 * Netværk (2 uger)
