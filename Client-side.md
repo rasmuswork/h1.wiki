@@ -15,10 +15,12 @@ JavaScript og jQuery, hvor målet er kommunikation med et backend Web API.
 6. Lærlingen kan anvende CSS selectors.
 
 7. Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m
+
 8. Lærlingen kan anvende Box modellen.
 
 9. Lærlingen kan udvikle responsive websider, evt. ved hjælp af et
 CSS/JavaScript framework.
+
 **Links:**
 M2: https://eu1files.itslearning.com/data/764/485292/Client_H1_M/Clientside-H1-M2.html
 
