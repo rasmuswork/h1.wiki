@@ -2,6 +2,7 @@
 
 Here you will find links and other relevant material for the H1 main course.
 
+* Studieteknik
 * Grundlæggende programmering (2 uger) Value types
 * Objektorienteret programmering (2 uger) refences types
 * Databaseprogrammering (1 uger)
