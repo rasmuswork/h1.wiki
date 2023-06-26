@@ -1,4 +1,4 @@
-Objektorienteret programmering (2 uger) refences types
+Goals:
 
 1. Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
 
@@ -36,3 +36,5 @@ Objektorienteret programmering (2 uger) refences types
 
  
 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
+
+***
