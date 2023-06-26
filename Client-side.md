@@ -23,6 +23,8 @@ CSS/JavaScript framework.
 
 **Links:**
 
+These links might stop working if the teacher shuts them down.
+
 M2: https://eu1files.itslearning.com/data/764/485292/Client_H1_M/Clientside-H1-M2.html
 
 M3: https://eu1files.itslearning.com/data/764/485292/Client_H1_M/Clientside-H1-M3.html
