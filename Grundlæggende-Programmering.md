@@ -29,6 +29,6 @@ parametre, samt gøre brug af disse.
 
 ***
 # Wiki part
-
-[Capture-min](https://github.com/rasmuswork/h1/assets/58067326/eececb74-8e8d-4ff2-8f6b-54559f10c92e)
+How is a class defined?
+![Capture-min](https://github.com/rasmuswork/h1/assets/58067326/eececb74-8e8d-4ff2-8f6b-54559f10c92e)
 
