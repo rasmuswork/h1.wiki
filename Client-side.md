@@ -57,4 +57,7 @@ Attributes: A tag can have a special infomation piece that we can attach, it's c
 ## CSS
 Cascading style sheets are used for just that styling, here we can define various classes with additonal attributes, it's here we can define just what the attribute does, things like color and size can be defined here, as well as font type and size. Addtionally we can use CSS to further structure our content, or **style** it. We can use various techniques like flexbox or z-index to define just where the content should be.
 
+## Javascript
+It's also possible to connect javascript with your website to enable things like triggers or more advanced features. It enables you to use some very advanced features though it might slow down the site considerably, so as with all things it's smart to consider if you really need another feature to your website. In this project we did not really touch upon javascript.
+
 
