@@ -1,6 +1,7 @@
 ### Welcome to the h1 wiki!
 
 Here you will find links and other relevant material for the H1 main course.
+You can also find the pages in the sidebar on the right side of the screen.
 
 * [Studieteknik](https://github.com/rasmuswork/h1/wiki/Studieteknik)
 * [Grundlæggende programmering (2 uger) Value types](https://github.com/rasmuswork/h1/wiki/Grundl%C3%A6ggende-Programmering)
