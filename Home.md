@@ -10,4 +10,4 @@ You can also find the pages in the sidebar on the right side of the screen.
 * [Computerteknologi (1 uger)](https://github.com/rasmuswork/h1/wiki/Computerteknologi)
 * [ClientSite-programmering (1 uger)](https://github.com/rasmuswork/h1/wiki/Client-side)
 * Objekt orienteret analyse og Design (1 uger)
-* Netværk (2 uger)
+* [Netværk (2 uger)](https://github.com/rasmuswork/h1/wiki/Netv%C3%A6rk)
