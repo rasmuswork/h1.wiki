@@ -26,3 +26,5 @@ multidimensionelle arrays.
 
 12. Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og
 parametre, samt gøre brug af disse.
+
+
