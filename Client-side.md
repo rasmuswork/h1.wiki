@@ -40,3 +40,5 @@ M6: https://page.itslearning.com/Files/19868681/Clientside-H1-M6.html
 # What have I worked on?
 
 During the course we got introduced to HTML and CSS as well as flexbox.
+
+We worked on making a website from scratch and afterwards worked towards perfectly copying a mockup.
