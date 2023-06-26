@@ -34,3 +34,9 @@ M4: https://eu1files.itslearning.com/data/764/485292/Client_H1_M/Clientside-H1-M
 M5: https://eu1files.itslearning.com/data/764/485292/Client_H1_M/Clientside-H1-M5.html
 
 M6: https://page.itslearning.com/Files/19868681/Clientside-H1-M6.html
+
+
+***
+# What have I worked on?
+
+During the course we got introduced to HTML and CSS as well as flexbox.
