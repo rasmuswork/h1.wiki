@@ -1,3 +1,5 @@
+Below is the comprehension goals of the course for fundamental programing.
+
 1.Eleven kan anvende et programmeringssprog til at udarbejde mindre konsol
 programmer, herunder fejlfinde og teste dem.
 
