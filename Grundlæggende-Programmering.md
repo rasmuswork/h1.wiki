@@ -43,3 +43,24 @@ The first part "public" is the access modifier.
 2nd part "class" is the keyword, "person" is the name of the class being defined. 
 This creates a template that can be used to instantiate a new object.
 It has no methods or properties yet.
+
+To add fields to the class we can write as following: 
+
+public class Person
+
+{
+
+    public string FirstName { get; set; }
+
+    public string LastName { get; set; }
+
+    public string Address { get; set; }
+
+    public int PhoneNumber { get; set; } = 0;
+
+    public int age { get; set; } = 0;
+}
+
+Now we have defined the type, that is person.
+other classes can now inherit these fields.
+Some of them have a default value set already, that is 0.
