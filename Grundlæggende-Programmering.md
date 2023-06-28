@@ -79,3 +79,4 @@ Some of them have a default value set already, that is 0.
 [protected internal](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/protected-internal): The type or member can be accessed by any code in the assembly in which it's declared, or from within a derived class in another assembly.
 
 [private protected](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private-protected): The type or member can be accessed by types derived from the class that are declared within its containing assembly.
+
