@@ -6,5 +6,5 @@ en arbejdsstation eller server.
 3. Eleven kan tilgå og udføre konfigurationsændringer på
 virtualiseringsplatforme.
 
-4.Eleven kan installere letvægtutility virtual maskiner og anvender dette i
+4. Eleven kan installere letvægtutility virtual maskiner og anvender dette i
 en cross-platform programmeringsmiljø og i Docker container.
