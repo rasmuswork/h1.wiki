@@ -61,6 +61,8 @@ public class Person
     public int age { get; set; } = 0;
 }
 
+***
+
 Now we have defined the type, that is person.
 other classes can now inherit these fields.
 Some of them have a default value set already, that is 0.
