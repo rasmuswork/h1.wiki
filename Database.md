@@ -25,3 +25,9 @@ tabeller.
 8. Eleven kan oprette og slette en database.
 
 9. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
+
+### **What i worked on**
+Mainly SQL and statements of various grades, setting up SSMS and make build in query's
+normalization as in the screenshot.
+
+![sql](https://github.com/rasmuswork/h1/assets/58067326/993bc388-de3d-44f3-9a9f-3ddcb3723a09)
