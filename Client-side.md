@@ -61,3 +61,6 @@ Cascading style sheets are used for just that styling, here we can define variou
 It's also possible to connect javascript with your website to enable things like triggers or more advanced features. It enables you to use some very advanced features though it might slow down the site considerably, so as with all things it's smart to consider if you really need another feature to your website. In this project we did not really touch upon javascript.
 
 
+
+
+
