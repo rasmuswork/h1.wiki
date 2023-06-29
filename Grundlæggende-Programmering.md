@@ -143,4 +143,5 @@ Overriding is about changing the behavior of a method that _already exists_ in a
 It lets the child class provide _its own implementation of a method that was already defined in the parent class_.
 
 The method in the child class must have the same name, return type, and parameters as the method in the parent class.
+
 When you call the method on an object, the actual type of the object determines which implementation to use.
