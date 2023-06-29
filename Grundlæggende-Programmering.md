@@ -108,3 +108,32 @@ An abstract class is a class that cannot be directly used to create objects. To 
 
 An abstract method can only be used in an abstract class, the body is provided by the derived class.
 
+### Overloading methods
+
+With overloading we can make a method have the same method but have different parameters at the same time. 
+
+int MyMethod(int x)
+float MyMethod(float x)
+double MyMethod(double x, double y)
+
+As the example we can see it now has multiple parameters while still using the same name.
+We can use it to for example, make a method that works for both int and doubles as seen below:
+// Example of overloading
+
+    static int PlusMethod(int x, int y)
+    {
+      return x + y;
+    }
+
+    static double PlusMethod(double x, double y)
+    {
+      return x + y;
+    }
+
+    static void Main(string[] args)
+    {
+      int myNum1 = PlusMethod(8, 5);
+      double myNum2 = PlusMethod(4.3, 6.26);
+      Console.WriteLine("Int: " + myNum1);
+      Console.WriteLine("Double: " + myNum2);
+    }  
