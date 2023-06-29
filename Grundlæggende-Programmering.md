@@ -96,6 +96,6 @@ the parameter less version is provided by the C# compiler, It initializes fields
 the string personName and int personAge is the input **parameters** you can call them ANYTHING it does not have to be named closely to what you are trying to input it into. Often the parameters are named like the fields they are trying to input into, but they don't need to be. The important thing is to ensure that that you call the parameters the correct data type so you can input it.
 
 // Usage
-Person person = new Person("John", 25); // Calling the constructor to create a new Person object
+`Person person = new Person("John", 25);` // Calling the constructor to create a new Person object
 
 The parameters are filled with a string "john" and an int "25" the new keyword is used to create the object. The type is Person.
