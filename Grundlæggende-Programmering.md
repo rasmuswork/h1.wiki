@@ -80,3 +80,7 @@ Some of them have a default value set already, that is 0.
 
 [private protected](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private-protected): The type or member can be accessed by types derived from the class that are declared within its containing assembly.
 
+### What is a constructor?
+
+A constructor is a special method that can be used to initialize objects, a class needs to be initialized before it makes an object. A class is a type.
+a class in itself is a reference type and is null until you initialize by using the 'new' operator.
