@@ -101,3 +101,10 @@ You can also see a constructor as a way of defining just what can be passed into
 `Person person = new Person("John", 25);` // Calling the constructor to create a new Person object
 
 The parameters are filled with a string "john" and an int "25" the new keyword is used to create the object. The type is Person.
+
+### Abstract Class
+
+An abstract class is a class that cannot be directly used to create objects. To access it it must be inherited from another class.
+
+An abstract method can only be used in an abstract class, the body is provided by the derived class.
+
