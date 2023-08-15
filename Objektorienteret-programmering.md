@@ -37,9 +37,8 @@ Goals:
  
 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
 
-An example of both class, method and default constructor.
+### Example code
 the non default constructor has input variables called name and age.
-
 The first class, Child, contains two private fields (name and age), two public constructors and one public method. The second class, StringTest, is used to contain Main.
 
 ```cs
