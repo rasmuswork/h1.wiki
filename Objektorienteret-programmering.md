@@ -37,7 +37,7 @@ Goals:
  
 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
 
-***
+```cs
 
 class Child
 
@@ -91,3 +91,4 @@ class StringTest
     Child #2: Sally, 10 years old.
     Child #3: N/A, 0 years old.
 */
+```
