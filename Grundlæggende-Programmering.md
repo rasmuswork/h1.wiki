@@ -97,6 +97,13 @@ the string `personName` and int `personAge` is the input **parameters** you can 
 
 You can also see a constructor as a way of defining just what can be passed into the class to fill out the fields of it.
 
+The default constructor is called by calling the a constructor without any parameters. as in:
+
+public Person()
+{
+name = "N/A";
+}
+
 // Usage
 `Person person = new Person("John", 25);` // Calling the constructor to create a new Person object
 
