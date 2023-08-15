@@ -40,6 +40,7 @@ Goals:
 ***
 
 class Child
+
 {
     private int age;
     private string name;
@@ -65,6 +66,7 @@ class Child
 }
 
 class StringTest
+
 {
     static void Main()
     {
