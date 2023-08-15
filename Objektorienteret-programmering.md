@@ -37,6 +37,9 @@ Goals:
  
 12. Eleven kan skelne mellem valget af "access modifiers"/virkefelter.
 
+An example of both class, method and default constructor.
+the non default constructor has input variables called name and age.
+
 ```cs
 
 class Child
