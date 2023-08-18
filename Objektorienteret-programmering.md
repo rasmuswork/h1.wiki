@@ -96,3 +96,8 @@ class StringTest
     Child #3: N/A, 0 years old.
 */
 ```
+
+### Method
+
+A method is always within  an object, therefore making functions in C# is hardly seen though it is possible.
+A method can be defined within a class, which is a type.
