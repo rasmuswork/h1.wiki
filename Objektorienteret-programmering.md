@@ -101,3 +101,12 @@ class StringTest
 
 A method is always within  an object, therefore making functions in C# is hardly seen though it is possible.
 A method can be defined within a class, which is a type.
+
+Properties are the ones defined by get, set.
+They are actually functions in disguise.
+You can define  custom get and set methods for each property.
+
+Fields are data stored directly on the class/object. They are actually variables.
+
+Methods are a subtype of a function, specific to OOP.
+It is simply a function owned by a class.
